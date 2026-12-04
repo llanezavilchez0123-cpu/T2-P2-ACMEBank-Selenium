@@ -44,4 +44,10 @@ public class LoginSteps {
 
         Assertions.assertEquals(mensajeEsperado, mensajeActual);
     }
+    @When("Se hace clic en el boton de Login sin ingresar datos")
+    public void iniciarSesionSinDatos() {
+
+        global.driver.findElement(By.id("loginBtn"))
+                .click();
+    }
 }
